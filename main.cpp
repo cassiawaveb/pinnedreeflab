@@ -37,18 +37,37 @@ void sum_range() {
     (void)acc;
 }
 
+void char_frequency() {
+    std::string text = "banana";
+    int count = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == 'a') count += 1;
+    }
+    (void)count;
+}
+
+void cube_value() {
+    int x = 7;
+    int cube = x * x * x;
+    (void)cube;
+}
+
 extern "C" int bright_thicket();
-extern "C" void eager_marble();
-extern "C" void silver_marble();
-extern "C" void bright_beacon();
+extern "C" void lucid_orbit();
+extern "C" void brisk_marble();
+extern "C" void radiant_signal();
+extern "C" void quiet_grove();
 
 int main() {
     least_multiple();
     count_bits();
     alternate_sum();
     sum_range();
-    eager_marble();
-    silver_marble();
-    bright_beacon();
+    char_frequency();
+    cube_value();
+    lucid_orbit();
+    brisk_marble();
+    radiant_signal();
+    quiet_grove();
     return bright_thicket();
 }
